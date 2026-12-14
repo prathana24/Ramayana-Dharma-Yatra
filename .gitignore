@@ -1,0 +1,10 @@
+game.zip
+Ramayana_Dharma_Yatra_map_design_freeze.zip
+
+# Generated files and local caches
+backups/
+build/
+test_results/
+optix7cache.db
+**/shader_cache/
+**/.godot/
