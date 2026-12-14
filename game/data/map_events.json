@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "default_enabled": false,
+  "check_interval_s": 14.0,
+  "fire_rain": {
+    "probability": 0.42,
+    "warning_s": 4.0,
+    "duration_s": 11.0,
+    "cooldown_s": 55.0,
+    "radius_m": 42.0,
+    "damage_per_sec": 8.0,
+    "tick_interval_s": 1.0,
+    "boss_suppress_distance_m": 160.0,
+    "min_offset_m": 18.0,
+    "max_offset_m": 58.0,
+    "flee_speed_mps": 5.2
+  },
+  "supply_drop": {
+    "probability": 0.30,
+    "duration_s": 95.0,
+    "cooldown_s": 85.0,
+    "loot_tier": 4,
+    "container_type": "drop_crate",
+    "min_offset_m": 26.0,
+    "max_offset_m": 74.0
+  }
+}

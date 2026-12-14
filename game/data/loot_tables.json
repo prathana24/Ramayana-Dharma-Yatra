@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "tiers": {
+    "1": {
+      "label": "Tier 1 — Peaceful Supplies",
+      "allow_weapons": false,
+      "rarity_weights": {"Common": 0.90, "Rare": 0.10, "Epic": 0.0, "Divine": 0.0, "Mythic": 0.0},
+      "item_pool": [],
+      "item_chance": 0.0,
+      "arrows": [6, 12],
+      "arrow_type_weights": {"ordinary": 1.0},
+      "consumable_pool": ["forest_fruits", "roasted_roots", "herbal_poultice"],
+      "bow_pool": [],
+      "healing": [15, 30],
+      "dharma": [18, 36]
+    },
+    "2": {
+      "label": "Tier 2 — Explorer Cache",
+      "allow_weapons": false,
+      "rarity_weights": {"Common": 0.48, "Rare": 0.42, "Epic": 0.10, "Divine": 0.0, "Mythic": 0.0},
+      "item_pool": [
+        "vanavasa_garb_saffron",
+        "tapasvi_jatabandha",
+        "rudraksha_mala",
+        "somarasa_tonic",
+        "dharma_kavacha"
+      ],
+      "item_chance": 0.45,
+      "arrows": [10, 18],
+      "arrow_type_weights": {"ordinary": 0.64, "fire": 0.24, "piercing": 0.12},
+      "consumable_pool": ["forest_fruits", "roasted_roots", "herbal_poultice", "somarasa_tonic"],
+      "bow_pool": ["tapasvi_ash_bow"],
+      "healing": [22, 42],
+      "dharma": [45, 90]
+    },
+    "3": {
+      "label": "Tier 3 — Chokepoint & Guard Vault",
+      "allow_weapons": true,
+      "rarity_weights": {"Common": 0.12, "Rare": 0.40, "Epic": 0.36, "Divine": 0.12, "Mythic": 0.0},
+      "item_pool": [
+        "emerald_panchavati_dhoti",
+        "vanara_vajra_guard",
+        "indigo_kundala",
+        "vayu_feather_charm",
+        "divya_arrows",
+        "sanjeevani_draught"
+      ],
+      "item_chance": 0.72,
+      "arrows": [16, 26],
+      "arrow_type_weights": {"ordinary": 0.34, "fire": 0.34, "piercing": 0.32},
+      "consumable_pool": ["forest_fruits", "royal_provisions", "somarasa_tonic", "sanjeevani_draught"],
+      "bow_pool": ["tapasvi_ash_bow", "kodanda_bow"],
+      "healing": [35, 65],
+      "dharma": [95, 165]
+    },
+    "4": {
+      "label": "Tier 4 — Danger POI Hot Drop",
+      "allow_weapons": true,
+      "rarity_weights": {"Common": 0.0, "Rare": 0.14, "Epic": 0.34, "Divine": 0.40, "Mythic": 0.12},
+      "item_pool": [
+        "ayodhya_royal_silk",
+        "lanka_obsidian_regalia",
+        "rakshasa_scale_mail",
+        "kodanda_bow",
+        "chandrahas_blade",
+        "surya_mukuta",
+        "dashagriva_kireeta",
+        "chudamani_signet",
+        "agneyastra_seal",
+        "sanjeevani_draught"
+      ],
+      "item_chance": 1.0,
+      "arrows": [24, 42],
+      "arrow_type_weights": {"ordinary": 0.12, "fire": 0.30, "piercing": 0.34, "divine": 0.24},
+      "consumable_pool": ["royal_provisions", "somarasa_tonic", "sanjeevani_draught"],
+      "bow_pool": ["kodanda_bow", "indrajit_celestial_bow"],
+      "healing": [55, 100],
+      "dharma": [185, 325]
+    }
+  },
+  "container_types": {
+    "village_supply": {"tier": 1, "allow_weapons": false, "display_name": "Village Supply Crate"},
+    "hermitage_herb": {"tier": 1, "allow_weapons": false, "display_name": "Hermitage Herbal Basket"},
+    "shrine_vessel": {"tier": 2, "allow_weapons": false, "display_name": "Sacred Shrine Vessel"},
+    "market_crate": {"tier": 2, "allow_weapons": false, "display_name": "Merchant Provision Chest"},
+    "camp_footlocker": {"tier": 2, "allow_weapons": true, "display_name": "Guard Camp Footlocker"},
+    "bastion_chest": {"tier": 3, "allow_weapons": true, "display_name": "Fortress War Coffer"},
+    "asura_armoury_vault": {"tier": 4, "allow_weapons": true, "display_name": "Asura Armoury Vault"},
+    "drop_crate": {"tier": 4, "allow_weapons": true, "display_name": "Divine Supply Drop"}
+  }
+}

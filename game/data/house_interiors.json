@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "archetypes": {
+    "forest_hut": {
+      "label": "Vanavas Timber Hut",
+      "size": [6.8, 3.4, 6.4],
+      "rooms": 1,
+      "wall_style": "teak_timber",
+      "floor_style": "packed_earth",
+      "light_color": [1.0, 0.78, 0.42],
+      "light_energy": 1.35,
+      "empty_chance": 0.15,
+      "container_type": "hermitage_herb",
+      "tier": 1,
+      "guard_kind": "",
+      "furniture": ["table", "herb_shelf", "mat"]
+    },
+    "abandoned_house": {
+      "label": "Abandoned Forest Dwelling",
+      "size": [7.4, 3.5, 6.8],
+      "rooms": 2,
+      "wall_style": "weathered_wood",
+      "floor_style": "sandstone",
+      "light_color": [0.82, 0.78, 0.70],
+      "light_energy": 0.55,
+      "empty_chance": 0.35,
+      "container_type": "village_supply",
+      "tier": 1,
+      "guard_kind": "",
+      "furniture": ["broken_table", "shelf"]
+    },
+    "supply_storehouse": {
+      "label": "Traveler Provision Depot",
+      "size": [8.6, 3.8, 7.6],
+      "rooms": 2,
+      "wall_style": "carved_sandstone",
+      "floor_style": "sandstone",
+      "light_color": [1.0, 0.80, 0.48],
+      "light_energy": 1.5,
+      "empty_chance": 0.05,
+      "container_type": "market_crate",
+      "tier": 2,
+      "guard_kind": "",
+      "furniture": ["table", "storage_rack", "crate_stack"]
+    },
+    "asura_occupied_house": {
+      "label": "Asura-Occupied Outpost House",
+      "size": [8.6, 3.8, 7.8],
+      "rooms": 2,
+      "wall_style": "dark_basalt",
+      "floor_style": "dark_basalt",
+      "light_color": [1.0, 0.42, 0.20],
+      "light_energy": 1.45,
+      "empty_chance": 0.0,
+      "container_type": "camp_footlocker",
+      "tier": 3,
+      "guard_kind": "armed_asura",
+      "furniture": ["weapon_rack", "table", "storage_rack"]
+    },
+    "lanka_residential": {
+      "label": "Lanka Stone Residence",
+      "size": [8.4, 4.0, 7.8],
+      "rooms": 2,
+      "wall_style": "lanka_gold_stone",
+      "floor_style": "sandstone",
+      "light_color": [1.0, 0.72, 0.36],
+      "light_energy": 1.45,
+      "empty_chance": 0.10,
+      "container_type": "bastion_chest",
+      "tier": 3,
+      "guard_kind": "rakshasa",
+      "furniture": ["table", "ornate_shelf", "mat"]
+    },
+    "lanka_armoury_house": {
+      "label": "Lanka Citadel Guardhouse",
+      "size": [9.6, 4.2, 8.4],
+      "rooms": 2,
+      "wall_style": "dark_basalt",
+      "floor_style": "dark_basalt",
+      "light_color": [1.0, 0.36, 0.18],
+      "light_energy": 1.65,
+      "empty_chance": 0.0,
+      "container_type": "asura_armoury_vault",
+      "tier": 4,
+      "guard_kind": "shield_guard",
+      "furniture": ["weapon_rack", "storage_rack", "table"]
+    }
+  }
+}

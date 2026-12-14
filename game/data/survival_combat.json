@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "hunger": {
+    "max": 100.0,
+    "initial": 92.0,
+    "decay_per_sec": 0.28,
+    "sprint_mult": 1.55,
+    "low_threshold": 25.0,
+    "low_stamina_regen_mult": 0.45,
+    "starvation_lethal": false
+  },
+  "healing": {
+    "channel_seconds": 2.2,
+    "interrupt_move_speed": 1.4
+  },
+  "inventory": {
+    "max_slots": 24,
+    "max_weight": 38.0
+  },
+  "bows": {
+    "kodanda_bow": {
+      "name": "Kodanda Bow",
+      "damage_bonus": 26.0,
+      "quiver_size": 18,
+      "reload_s": 1.0,
+      "projectile_speed": 36.0,
+      "weight": 2.8,
+      "rare": false
+    },
+    "tapasvi_ash_bow": {
+      "name": "Vanavasa Ash Bow",
+      "damage_bonus": 19.0,
+      "quiver_size": 12,
+      "reload_s": 0.9,
+      "projectile_speed": 32.0,
+      "weight": 2.1,
+      "rare": false
+    },
+    "indrajit_celestial_bow": {
+      "name": "Vajra-Dhanush",
+      "damage_bonus": 34.0,
+      "quiver_size": 20,
+      "reload_s": 0.85,
+      "projectile_speed": 42.0,
+      "weight": 3.0,
+      "rare": true
+    }
+  },
+  "arrows": {
+    "ordinary": {
+      "name": "Ordinary Arrows",
+      "short": "ORD",
+      "dmg_mult": 1.0,
+      "burn_dps": 0.0,
+      "burn_s": 0.0,
+      "armor_pen": 0.0,
+      "color": [0.95, 0.84, 0.36],
+      "rare": false,
+      "initial_loaded": 12,
+      "initial_reserve": 24,
+      "bundle_qty": 12,
+      "weight_per_arrow": 0.05
+    },
+    "fire": {
+      "name": "Agni Fire Arrows",
+      "short": "FIRE",
+      "dmg_mult": 1.15,
+      "burn_dps": 6.0,
+      "burn_s": 4.0,
+      "armor_pen": 0.15,
+      "color": [1.0, 0.42, 0.14],
+      "rare": false,
+      "initial_loaded": 0,
+      "initial_reserve": 6,
+      "bundle_qty": 6,
+      "weight_per_arrow": 0.06
+    },
+    "piercing": {
+      "name": "Piercing Arrows",
+      "short": "PIERCE",
+      "dmg_mult": 1.22,
+      "burn_dps": 0.0,
+      "burn_s": 0.0,
+      "armor_pen": 0.78,
+      "color": [0.64, 0.90, 1.0],
+      "rare": false,
+      "initial_loaded": 0,
+      "initial_reserve": 6,
+      "bundle_qty": 6,
+      "weight_per_arrow": 0.07
+    },
+    "divine": {
+      "name": "Divine Astra Arrows",
+      "short": "DIVINE",
+      "dmg_mult": 2.25,
+      "burn_dps": 8.0,
+      "burn_s": 3.0,
+      "armor_pen": 1.0,
+      "color": [0.22, 0.96, 0.90],
+      "rare": true,
+      "initial_loaded": 0,
+      "initial_reserve": 0,
+      "bundle_qty": 3,
+      "weight_per_arrow": 0.08
+    }
+  },
+  "consumables": {
+    "forest_fruits": {
+      "name": "Dandaka Wild Fruits",
+      "kind": "food",
+      "hunger_restore": 20.0,
+      "heal_hp": 4.0,
+      "weight": 0.4,
+      "initial_qty": 3,
+      "rarity": "Common"
+    },
+    "roasted_roots": {
+      "name": "Ashram Roasted Roots",
+      "kind": "food",
+      "hunger_restore": 34.0,
+      "heal_hp": 8.0,
+      "weight": 0.6,
+      "initial_qty": 2,
+      "rarity": "Common"
+    },
+    "royal_provisions": {
+      "name": "Hermitage Provisions",
+      "kind": "food",
+      "hunger_restore": 55.0,
+      "heal_hp": 15.0,
+      "weight": 0.9,
+      "initial_qty": 1,
+      "rarity": "Rare"
+    },
+    "herbal_poultice": {
+      "name": "Tulsi Herbal Wrap",
+      "kind": "heal",
+      "hunger_restore": 0.0,
+      "heal_hp": 32.0,
+      "weight": 0.5,
+      "initial_qty": 3,
+      "rarity": "Common"
+    },
+    "somarasa_tonic": {
+      "name": "Vanavas Focus Draught",
+      "kind": "heal",
+      "hunger_restore": 10.0,
+      "heal_hp": 48.0,
+      "weight": 0.7,
+      "initial_qty": 1,
+      "rarity": "Rare"
+    },
+    "sanjeevani_draught": {
+      "name": "Sanjeevani Elixir",
+      "kind": "heal",
+      "hunger_restore": 15.0,
+      "heal_hp": 100.0,
+      "weight": 0.8,
+      "initial_qty": 0,
+      "rarity": "Divine"
+    }
+  }
+}
